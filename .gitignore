@@ -1,0 +1,16 @@
+# Ignore node_modules
+node_modules/
+
+# Ignore build and dist files
+build/
+dist/
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+
+# Ignore environment and cache files
+.env
+.cache/
